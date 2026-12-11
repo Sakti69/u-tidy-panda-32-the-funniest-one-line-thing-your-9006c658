@@ -3,7 +3,10 @@ import pathlib
 
 # Dying-laptop last words, revised: "3 a.m." makes the history specific,
 # and the final three words ("I saved it") flip never-judged into a threat.
-LINE = "Remember me kindly: at 1% I still never judged your 3 a.m. search history. I saved it."
+LINE = (
+    "Remember me kindly: at 1% I still never judged "
+    "your 3 a.m. search history. I saved it."
+)
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 
 
